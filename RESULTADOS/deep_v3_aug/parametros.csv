@@ -1,0 +1,4 @@
+modelo,parametros_totales,entrenables,no_entrenables
+CNN,25857,25633,224
+MobileNetV2 (32 unid.),2299009,41025,2257984
+MobileNetV2 (64 unid.),2340033,82049,2257984

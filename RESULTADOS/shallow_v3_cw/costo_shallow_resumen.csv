@@ -1,0 +1,5 @@
+,seg_seleccion,seg_seleccion,seg_seleccion,seg_ajuste_clasificador,seg_ajuste_clasificador,seg_ajuste_clasificador,ms_inferencia_por_registro,ms_inferencia_por_registro,ms_inferencia_por_registro,vectores_soporte_o_nodos,vectores_soporte_o_nodos,vectores_soporte_o_nodos
+,median,min,max,median,min,max,median,min,max,median,min,max
+modelo,,,,,,,,,,,,
+RandomForest,0.101,0.0951,0.1552,0.2858,0.1385,0.8578,0.4304,0.2138,1.4094,5022.0,1808,14268
+SVM,0.1517,0.0974,0.1952,0.002,0.0012,0.0287,0.0142,0.0091,0.0292,56.0,52,67
