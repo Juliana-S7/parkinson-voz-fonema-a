@@ -25,11 +25,30 @@ Código y archivos de reproducción del trabajo de grado de Juliana Sarria (Univ
 | `DEEP_params_costo_aumento.ipynb` | Parámetros, costo computacional y aumento de datos |
 | `Sistema_final.ipynb` | Genera `sistema_final.py`, entrena el modelo final y evalúa el sistema |
 | `Rechazo_riesgo_cobertura.ipynb` | Opción de rechazo: riesgo frente a cobertura |
-| `Obs14_delta_Platt_umbral.ipynb` | Verificación del umbral δ y de la calibración de Platt |
+| `UMBRAL_DELTA_Y_CALIBRACION.ipynb` | Verificación del umbral δ y de la calibración de Platt |
 | `Tablas_anexo_por_pliegue.ipynb` | Tablas por pliegue del Anexo |
-| `Obs8_Obs10_pruebas_y_correlacion.ipynb` | Mann-Whitney con Holm, delta de Cliff y correlación recorte frente a ventanas |
-| `Obs3b_Obs7b_correlacion_y_curvas.ipynb` | Correlación entre características y curvas de entrenamiento |
-| `Obs4_barrido_k_regla_1SE.ipynb` | Barrido de k de 1 a 18 con la regla de una desviación estándar |
+| `PRUEBAS_POR_CARACTERISTICA.ipynb` | Mann-Whitney con Holm, delta de Cliff y correlación recorte frente a ventanas |
+| `CORRELACION_Y_CURVAS_ENTRENAMIENTO.ipynb` | Correlación entre características y curvas de entrenamiento |
+| `BARRIDO_K_REGLA_1SE.ipynb` | Barrido de k de 1 a 18 con la regla de una desviación estándar |
+
+## Resultados y tablas del informe
+
+| Carpeta o archivo | Corresponde a |
+|---|---|
+| `RESULTADOS/shallow_v2/` | SVM y Random Forest con un recorte: Tablas 4.4 y 4.5, Figura 4.4 y Tablas 6.8 a 6.10 |
+| `RESULTADOS/shallow_multiventana/` | SVM y Random Forest con varias ventanas: Tabla 4.7, Figura 4.5 y Tablas 6.13 a 6.15 |
+| `RESULTADOS/deep_v3/` | CNN y MobileNetV2 con un recorte: Tabla 4.8, Figura 4.6 y Tablas 6.11 y 6.12 |
+| `RESULTADOS/deep_multiventana/` | CNN y MobileNetV2 con varias ventanas: Tabla 4.10, Figura 4.7 y Tablas 6.16 y 6.17 |
+| `RESULTADOS/deep_v2/` | Versión previa de las redes con configuración fija, usada como comparación de `deep_v3` |
+| `RESULTADOS/deep_v3_aug/` | Parámetros y costo computacional de las redes (Tabla 4.9) y aumento de datos (Sección 4.8.2) |
+| `RESULTADOS/shallow_v3_cw/` | Costo computacional de los modelos superficiales |
+| `RESULTADOS/obs3b_obs7b/` | Matriz de correlación y curvas de entrenamiento: Figuras 6.1 y 6.2 |
+| `RESULTADOS/obs4_barrido_k/` | Barrido del número de características: Figura 6.3 y Sección 4.10.2 |
+| `RESULTADOS/obs8_obs10/` | Pruebas por característica y correlación recorte frente a ventanas: Tabla 6.7 |
+| `DATOS/puntajes_oof_svm.csv` | Puntajes de la opción de rechazo: Tabla 4.16 y Figura 4.8 |
+| `DATOS/puntajes_loo.csv` | Puntajes dejando un audio fuera: Tabla 6.5 |
+
+La Tabla 4.6 (efecto de `class_weight` y del umbral de Youden) y la Tabla 6.6 se obtienen ejecutando `SHALLOW_classweight_youden.ipynb`.
 
 ## Datos
 
@@ -37,6 +56,7 @@ Código y archivos de reproducción del trabajo de grado de Juliana Sarria (Univ
 - `folds_5.csv`: pliegues de la validación para las semillas 42, 43 y 44.
 - `caracteristicas_ventanas_1.5_0.75_8.csv`: características por ventana (570 ventanas).
 - `puntajes_oof_svm.csv`: puntajes fuera de muestra del SVM usados en la opción de rechazo.
+- `puntajes_loo.csv`: puntajes dejando un audio fuera, usados para verificar el umbral y la calibración.
 
 ## Base de datos original
 
