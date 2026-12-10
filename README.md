@@ -16,7 +16,7 @@ Código y archivos de reproducción del trabajo de grado de Juliana Sarria (Univ
 | Cuaderno | Qué hace |
 |---|---|
 | `PREPROCESAMIENTO.ipynb` | Etapa 1: remuestreo, offset DC, reducción de ruido, silencios, recorte a 1,5 s y normalización |
-| `EXTRACCIÓN DE CARACTERISTICAS.ipynb` | Etapa 2: 18 características acústicas por audio y espectrogramas de mel |
+| `EXTRACCIÓN_DE_CARACTERISTICAS.ipynb` | Etapa 2: 18 características acústicas por audio y espectrogramas de mel |
 | `CLASIFICACIÓN_SHALLOW.ipynb` | Etapa 3A: SVM y Random Forest con un recorte por audio |
 | `CLASIFICACION_SHALLOW_multiventana.ipynb` | SVM y Random Forest con varias ventanas de 1,5 s por audio |
 | `CLASIFICACION_DEEP.ipynb`, `CLASIFICACION_DEEP_v3.ipynb` | Etapa 3B: CNN y MobileNetV2 con un recorte (v3: con búsqueda de hiperparámetros) |
